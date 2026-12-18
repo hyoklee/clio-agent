@@ -927,7 +927,7 @@ requires-dist = [
     { name = "gdrive-fsspec", specifier = ">=0.4.1" },
     { name = "github-copilot-sdk", marker = "extra == 'copilot'", specifier = ">=1.0.35" },
     { name = "globus-sdk", specifier = ">=4.6.0" },
-    { name = "globus-sdk", marker = "extra == 'argonne'", specifier = ">=3.0.0" },
+    { name = "globus-sdk", marker = "extra == 'argonne'", specifier = ">=4.6.0" },
     { name = "globusfs", specifier = "==0.2.1" },
     { name = "h5grove", specifier = ">=4.0.0" },
     { name = "h5netcdf", specifier = ">=1.3" },
